@@ -15,7 +15,4 @@ pnpm dev
 pnpm build
 ```
 
-构建输出在 `dist/`。部署到 Cloudflare Pages、Vercel 等静态托管时：
-
-- 构建命令：`pnpm build`
-- 输出目录：`dist`
+构建输出在 `dist/`。推送到 `main` 后，`.github/workflows/deploy.yml` 会自动构建并发布到 GitHub Pages，站点地址为 <https://xingxingmofashu.com>。
