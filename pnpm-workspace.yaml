@@ -2,3 +2,7 @@ packages: []
 
 minimumReleaseAgeExclude:
   - '@xingxingmofashu/ui@1.1.0'
+
+allowBuilds:
+  esbuild: true
+  workerd: true

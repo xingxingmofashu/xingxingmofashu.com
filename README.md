@@ -12,7 +12,8 @@ pnpm dev
 ## 构建与部署
 
 ```bash
-pnpm build
+pnpm build   # tsc --noEmit && cf build
+pnpm deploy  # cf deploy
 ```
 
-构建输出在 `dist/`。
+构建产物在 `.cloudflare/output/v1/`，Cloudflare Worker 名为 `xingxingmofashu`。
