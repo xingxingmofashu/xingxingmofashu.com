@@ -1,6 +1,6 @@
 # xingxingmofashu.com
 
-星星魔法术的个人主页。一个简单的 Vite + React 单页，使用 `@xingxingmofashu/ui` 的 `Card` 和 `Button`，没有路由和数据层。
+星星魔法术的个人主页。一个简单的 Vite + React + TypeScript 单页，使用 `@xingxingmofashu/ui`，没有路由和数据层。
 
 ## 本地开发
 
