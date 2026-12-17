@@ -15,4 +15,4 @@ pnpm dev
 pnpm build
 ```
 
-构建输出在 `dist/`。推送到 `main` 后，`.github/workflows/deploy.yml` 会自动构建并发布到 GitHub Pages，站点地址为 <https://xingxingmofashu.com>。
+构建输出在 `dist/`。
